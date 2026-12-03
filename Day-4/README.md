@@ -198,4 +198,4 @@ also counts the AI messages and tool messages in the trace.
 
 ## Author
 
-**Karthik Nallakula**
+**Pragnya Yelisetti**
