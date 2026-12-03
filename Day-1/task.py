@@ -1,7 +1,7 @@
 """
 Day 1 - How LLMs work, and your first API call
 Drive Ready - AI Agents | One Person Company (OPC) Initiative
-Student: Karthik Nallakula (24P31A0550)
+Student: Pragnya Yelisetti (24B11CS507)
 
 What this does:
     Calls an LLM through the Groq API and asks one bakery question
